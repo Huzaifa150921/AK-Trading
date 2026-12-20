@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AK Trading | Ahmad Khan Trading — Iron &amp; Industrial Wire Wholesaler, Gujranwala</title>
+  <meta name="description" content="Gujranwala's trusted industrial partner for Iron, GI Wire, Seam Wire, and Nail Wire. Direct wholesale supply by Proprietor Ahmad Khan." />
+
+  <!-- Google Fonts: Cinzel, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cinzel', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#06080C',
+            charcoal: {
+              900: '#0D1117',
+              800: '#131922',
+              700: '#1C2431',
+            },
+            gold: {
+              300: '#F3D578',
+              400: '#E5C158',
+              500: '#D4AF37',
+              600: '#B59129',
+              700: '#9A7B2C',
+            },
+            titanium: '#CBD5E1',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --gold-border: rgba(212, 175, 55, 0.22);
+      --gold-glow: rgba(212, 175, 55, 0.35);
+    }
+
+    body {
+      background-color: #06080C;
+      color: #CBD5E1;
+      overflow-x: hidden;
+    }
+
+    /* Gold Hairline Borders & Glassmorphism */
+    .gold-border {
+      border: 1px solid var(--gold-border);
+    }
+    .glass-panel {
+      background: rgba(13, 17, 23, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--gold-border);
+    }
+
+    /* Metallic Gold Text Gradient */
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #F3D578 0%, #D4AF37 48%, #9A7B2C 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Animated Gold Shimmer Button Sweep */
+    .btn-shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-shimmer::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      transform: skewX(-25deg);
+      transition: left 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-shimmer:hover::after {
+      left: 150%;
+    }
+
+    /* Staggered Hero Entrance */
+    .hero-stagger {
+      opacity: 0;
+      transform: translateY(28px);
+      animation: heroFadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .delay-100 { animation-delay: 0.1s; }
+    .delay-200 { animation-delay: 0.22s; }
+    .delay-300 { animation-delay: 0.36s; }
+    .delay-400 { animation-delay: 0.5s; }
+    @keyframes heroFadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Infinite Industrial Marquee */
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 32s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Scroll Reveal System */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* 3D Tilt & Cursor Spotlight Card */
+    .spotlight-card {
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.25s ease-out, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .spotlight-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: radial-gradient(
+        420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        rgba(243, 213, 120, 0.45),
+        transparent 55%
+      );
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+
+    /* Pillar Card Animated Hover Border */
+    .pillar-card {
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease;
+    }
+    .pillar-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(212, 175, 55, 0.65);
+    }
+
+    /* Floating WhatsApp Pulse Ring */
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.75; }
+      70% { transform: scale(1.45); opacity: 0; }
+      100% { transform: scale(1.45); opacity: 0; }
+    }
+    .wa-pulse::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      border: 2px solid #D4AF37;
+      animation: pulseRing 2.2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #06080C; }
+    ::-webkit-scrollbar-thumb { background: #262E3D; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #D4AF37; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-500 selection:text-obsidian">
+
+  <!-- ==================== 1. TOP GOLD SCROLL PROGRESS BAR ==================== -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-[3px] w-0 z-[60] bg-gradient-to-r from-gold-700 via-gold-300 to-gold-500 shadow-[0_0_12px_rgba(212,175,55,0.85)] transition-[width] duration-75"></div>
+
+  <!-- ==================== STICKY NAVIGATION HEADER ==================== -->
+  <header class="sticky top-0 z-50 bg-obsidian/85 backdrop-blur-xl border-b border-gold-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Crest & Monogram -->
+        <a href="#home" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="relative w-12 h-12 flex items-center justify-center">
+            <svg class="w-12 h-12 transition-transform duration-500 group-hover:scale-105" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="crestGold" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#F3D578"/>
+                  <stop offset="50%" stop-color="#D4AF37"/>
+                  <stop offset="100%" stop-color="#9A7B2C"/>
+                </linearGradient>
+              </defs>
+              <polygon points="28,2 51,15 51,41 28,54 5,41 5,15" fill="#0D1117" stroke="url(#crestGold)" stroke-width="1.8"/>
+              <polygon points="28,7 46,17.5 46,38.5 28,49 10,38.5 10,17.5" fill="none" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+              <path d="M16 37L22.5 19H25.8L30.2 33.5M18.6 31H27.2" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M31.5 19V37M31.5 28L39.5 19M34 25.5L40.5 37" stroke="url(#crestGold)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="block font-display font-bold text-xl tracking-[0.14em] text-white leading-none">AK TRADING</span>
+            <span class="block font-mono text-[10px] tracking-[0.22em] uppercase text-gold-400 mt-1.5">Ahmad Khan Trading</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-8" aria-label="Primary Navigation">
+          <a href="#home" class="text-xs font-semibold uppercase tracking-[0.16em] text-slate-300 hover:text-gold-300 transition-colors">Home</a>
+          <a href="#portfolio" class="text-xs font-semibold uppercase tracking-[0.16em] text-slate-300 hover:text-gold-300 transition-colors">Portfolio</a>
+          <a href="#heritage" class="text-xs font-semibold uppercase tracking-[0.16em] text-slate-300 hover:text-gold-300 transition-colors">Why AK</a>
+          <a href="#quote-builder" class="text-xs font-semibold uppercase tracking-[0.16em] text-slate-300 hover:text-gold-300 transition-colors flex items-center gap-2">
+            Quote Builder
+            <span id="nav-quote-count" class="hidden px-2 py-0.5 font-mono text-[10px] font-bold rounded-full bg-gold-500 text-obsidian">0</span>
+          </a>
+          <a href="#contact" class="text-xs font-semibold uppercase tracking-[0.16em] text-slate-300 hover:text-gold-300 transition-colors">Contact</a>
+        </nav>
+
+        <!-- CTA & Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="#quote-builder" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gradient-to-r from-gold-300 via-gold-500 to-gold-700 text-obsidian font-bold text-xs uppercase tracking-[0.12em] btn-shimmer shadow-[0_0_24px_rgba(212,175,55,0.22)]">
+            Wholesale Quote
+          </a>
+          <button id="mobile-open-btn" type="button" class="lg:hidden p-2.5 rounded-lg gold-border text-gold-300 hover:bg-charcoal-800 focus:outline-none" aria-label="Open menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MOBILE SLIDE-OVER MENU ==================== -->
+  <div id="mobile-drawer-overlay" class="fixed inset-0 z-[70] bg-obsidian/80 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300"></div>
+  <aside id="mobile-drawer" class="fixed top-0 right-0 z-[80] h-full w-80 max-w-[85vw] bg-charcoal-900 border-l border-gold-500/25 p-6 flex flex-col justify-between translate-x-full transition-transform duration-300 ease-out">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-gold-500/20">
+        <div>
+          <span class="font-display font-bold text-lg tracking-[0.14em] text-white">AK TRADING</span>
+          <span class="block font-mono text-[10px] tracking-[0.18em] text-gold-400 uppercase mt-0.5">Gujranwala, Pakistan</span>
+        </div>
+        <button id="mobile-close-btn" type="button" class="p-2 rounded-lg text-slate-400 hover:text-gold-300 hover:bg-charcoal-800" aria-label="Close menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <nav class="mt-8 space-y-2">
+        <a href="#home" class="mobile-link block px-4 py-3.5 rounded-xl text-sm font-semibold uppercase tracking-[0.14em] text-slate-200 hover:bg-charcoal-800 hover:text-gold-300">Home</a>
+        <a href="#portfolio" class="mobile-link block px-4 py-3.5 rounded-xl text-sm font-semibold uppercase tracking-[0.14em] text-slate-200 hover:bg-charcoal-800 hover:text-gold-300">Product Portfolio</a>
+        <a href="#heritage" class="mobile-link block px-4 py-3.5 rounded-xl text-sm font-semibold uppercase tracking-[0.14em] text-slate-200 hover:bg-charcoal-800 hover:text-gold-300">Why AK Trading</a>
+        <a href="#quote-builder" class="mobile-link flex items-center justify-between px-4 py-3.5 rounded-xl text-sm font-semibold uppercase tracking-[0.14em] text-slate-200 hover:bg-charcoal-800 hover:text-gold-300">
+          <span>Quote Builder</span>
+          <span id="mobile-quote-count" class="hidden px-2 py-0.5 font-mono text-xs font-bold rounded-full bg-gold-500 text-obsidian">0</span>
+        </a>
+        <a href="#contact" class="mobile-link block px-4 py-3.5 rounded-xl text-sm font-semibold uppercase tracking-[0.14em] text-slate-200 hover:bg-charcoal-800 hover:text-gold-300">Executive Contact</a>
+      </nav>
+    </div>
+    <div class="pt-6 border-t border-gold-500/20 space-y-3">
+      <a href="tel:03004698002" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl gold-border text-gold-300 font-mono text-sm font-semibold hover:bg-charcoal-800">
+        0300-4698002
+      </a>
+      <a href="#quote-builder" class="mobile-link flex items-center justify-center w-full py-3.5 rounded-xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-700 text-obsidian font-bold text-xs uppercase tracking-[0.14em]">
+        Request Wholesale Quote
+      </a>
+    </div>
+  </aside>
+
+  <!-- ==================== 2 & 3. HERO SECTION WITH HTML5 CANVAS ==================== -->
+  <section id="home" class="relative min-h-[90vh] flex items-center overflow-hidden bg-obsidian">
+    <!-- Interactive Tensile Wire-Mesh Canvas -->
+    <canvas id="hero-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+    <!-- Subtle Vignette & Radial Gold Sheen -->
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(212,175,55,0.12),transparent_55%),radial-gradient(ellipse_at_bottom_left,rgba(15,23,42,0.85),#06080C_75%)] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full">
+      <div class="max-w-4xl">
+        <!-- Prestige Badge -->
+        <div class="hero-stagger delay-100 inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-charcoal-900/90 gold-border mb-8">
+          <span class="w-2 h-2 rounded-full bg-gold-400 shadow-[0_0_10px_#F3D578] animate-pulse"></span>
+          <span class="font-mono text-[11px] sm:text-xs tracking-[0.22em] uppercase text-gold-300 font-medium">
+            Gujranwala's Trusted Industrial Partner
+          </span>
+        </div>
+
+        <!-- Monumental Headline -->
+        <h1 class="hero-stagger delay-200 font-display font-bold text-4xl sm:text-6xl lg:text-[4.25rem] leading-[1.08] tracking-wide text-white">
+          Forged in Precision.<br />
+          <span class="text-gold-gradient">Iron &amp; Industrial Wire</span><br />
+          at Wholesale Scale.
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero-stagger delay-300 mt-7 text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+          <strong class="text-white">AK Trading (Ahmad Khan Trading)</strong> supplies structural &amp; industrial-grade
+          <span class="text-gold-300 font-medium">Iron</span>,
+          <span class="text-gold-300 font-medium">GI Wire</span>,
+          <span class="text-gold-300 font-medium">Seam Wire</span>, and
+          <span class="text-gold-300 font-medium">Nail Wire</span>
+          from Khiali Chowk, Gujranwala to factories, workshops, and hardware distributors nationwide.
+        </p>
+
+        <!-- Dual CTAs -->
+        <div class="hero-stagger delay-400 mt-10 flex flex-col sm:flex-row gap-4">
+          <a href="#quote-builder" class="btn-shimmer inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-700 text-obsidian font-bold text-sm uppercase tracking-[0.12em] shadow-[0_10px_35px_rgba(212,175,55,0.28)] transition-transform hover:-translate-y-0.5">
+            <span>Request Wholesale Quote</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <a href="#portfolio" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-charcoal-900/80 hover:bg-charcoal-800 gold-border text-white hover:text-gold-300 font-semibold text-sm uppercase tracking-[0.12em] transition-all">
+            <span>Explore Portfolio</span>
+          </a>
+        </div>
+
+        <!-- Proprietor Signature Line -->
+        <div class="hero-stagger delay-400 mt-12 pt-8 border-t border-gold-500/15 flex flex-wrap items-center gap-x-8 gap-y-3 text-xs font-mono text-slate-400">
+          <span>PROPRIETOR: <strong class="text-white">AHMAD KHAN</strong></span>
+          <span>PRIMARY LINE: <a href="tel:03004698002" class="text-gold-300 hover:underline">0300-4698002</a></span>
+          <span>HUB: <strong class="text-slate-200">KHIALI CHOWK, GUJRANWALA</strong></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. INFINITE INDUSTRIAL MARQUEE STRIP ==================== -->
+  <div class="bg-charcoal-900 border-y border-gold-500/25 py-4 overflow-hidden select-none">
+    <div class="marquee-track font-mono text-xs sm:text-sm tracking-[0.24em] uppercase text-gold-300/90 font-medium">
+      <div class="flex items-center gap-10 pr-10">
+        <span>IRON SUPPLY</span><span class="text-gold-500">◆</span>
+        <span>GI WIRE</span><span class="text-gold-500">◆</span>
+        <span>SEAM WIRE</span><span class="text-gold-500">◆</span>
+        <span>NAIL WIRE</span><span class="text-gold-500">◆</span>
+        <span>BULK WHOLESALE</span><span class="text-gold-500">◆</span>
+        <span>GUJRANWALA TO NATIONWIDE</span><span class="text-gold-500">◆</span>
+        <span>SWG 8 TO 22</span><span class="text-gold-500">◆</span>
+      </div>
+      <div class="flex items-center gap-10 pr-10" aria-hidden="true">
+        <span>IRON SUPPLY</span><span class="text-gold-500">◆</span>
+        <span>GI WIRE</span><span class="text-gold-500">◆</span>
+        <span>SEAM WIRE</span><span class="text-gold-500">◆</span>
+        <span>NAIL WIRE</span><span class="text-gold-500">◆</span>
+        <span>BULK WHOLESALE</span><span class="text-gold-500">◆</span>
+        <span>GUJRANWALA TO NATIONWIDE</span><span class="text-gold-500">◆</span>
+        <span>SWG 8 TO 22</span><span class="text-gold-500">◆</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 6. ANIMATED PRESTIGE METRICS BAR ==================== -->
+  <section class="py-16 bg-obsidian border-b border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="reveal glass-panel rounded-2xl p-6 text-center">
+          <div class="font-mono text-3xl sm:text-4xl font-bold text-gold-gradient">
+            <span class="counter" data-target="4">0</span>
+          </div>
+          <p class="mt-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-white">Core Metal Lines</p>
+          <p class="mt-1 text-xs text-slate-400">Iron, GI, Seam &amp; Nail Wire</p>
+        </div>
+
+        <div class="reveal glass-panel rounded-2xl p-6 text-center" style="transition-delay: 80ms;">
+          <div class="font-mono text-3xl sm:text-4xl font-bold text-gold-gradient">
+            8–<span class="counter" data-target="22">0</span> <span class="text-xl">SWG</span>
+          </div>
+          <p class="mt-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-white">Precision Gauges</p>
+          <p class="mt-1 text-xs text-slate-400">Consistent Tensile Diameter</p>
+        </div>
+
+        <div class="reveal glass-panel rounded-2xl p-6 text-center" style="transition-delay: 160ms;">
+          <div class="font-mono text-3xl sm:text-4xl font-bold text-gold-gradient">
+            <span class="counter" data-target="100">0</span>%
+          </div>
+          <p class="mt-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-white">Weight Accuracy</p>
+          <p class="mt-1 text-xs text-slate-400">Verified Digital Scale Dispatch</p>
+        </div>
+
+        <div class="reveal glass-panel rounded-2xl p-6 text-center" style="transition-delay: 240ms;">
+          <div class="font-mono text-3xl sm:text-4xl font-bold text-gold-gradient">
+            <span class="counter" data-target="24">0</span>/7
+          </div>
+          <p class="mt-2 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-white">Wholesale Inquiry</p>
+          <p class="mt-1 text-xs text-slate-400">Direct WhatsApp Dispatch Desk</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. INTERACTIVE PRODUCT SHOWCASE ==================== -->
+  <section id="portfolio" class="py-24 bg-charcoal-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header & Filter Tabs -->
+      <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-14">
+        <div>
+          <span class="font-mono text-xs tracking-[0.25em] uppercase text-gold-400">Industrial Portfolio</span>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2 tracking-wide">
+            Core Metal &amp; Wire Lines
+          </h2>
+          <p class="mt-3 text-slate-400 max-w-2xl text-sm sm:text-base">
+            Engineered for durability, uniform ductility, and uninterrupted production across fabrication, construction, and nail manufacturing.
+          </p>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="filter-bar" class="inline-flex flex-wrap gap-2 p-1.5 rounded-xl bg-obsidian gold-border">
+          <button type="button" data-filter="all" class="filter-pill px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider transition-all bg-gradient-to-r from-gold-300 to-gold-500 text-obsidian">All Products</button>
+          <button type="button" data-filter="Iron" class="filter-pill px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider transition-all text-slate-300 hover:text-gold-300">Iron</button>
+          <button type="button" data-filter="GI Wire" class="filter-pill px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider transition-all text-slate-300 hover:text-gold-300">GI Wire</button>
+          <button type="button" data-filter="Seam Wire" class="filter-pill px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider transition-all text-slate-300 hover:text-gold-300">Seam Wire</button>
+          <button type="button" data-filter="Nail Wire" class="filter-pill px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider transition-all text-slate-300 hover:text-gold-300">Nail Wire</button>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. PRESTIGIOUS "WHY AK TRADING" PILLARS ==================== -->
+  <section id="heritage" class="py-24 bg-obsidian border-y border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal text-center max-w-3xl mx-auto mb-16">
+        <span class="font-mono text-xs tracking-[0.25em] uppercase text-gold-400">The AK Standard</span>
+        <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2 tracking-wide">
+          Why Industry Leaders Choose <span class="text-gold-gradient">AK Trading</span>
+        </h2>
+        <p class="mt-4 text-slate-400 text-sm sm:text-base">
+          Decades of industrial discipline, transparent dealing, and personal oversight from Gujranwala's premier metal trading desk.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Pillar 1 -->
+        <div class="reveal pillar-card glass-panel rounded-2xl p-7">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 gold-border flex items-center justify-center text-gold-300 mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <span class="font-mono text-[11px] text-gold-400 tracking-widest">01 / PRICING</span>
+          <h3 class="font-display font-bold text-xl text-white mt-2">Direct Wholesale Pricing</h3>
+          <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+            Competitive daily market rates with zero broker markup, giving workshops and distributors stronger margins.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="reveal pillar-card glass-panel rounded-2xl p-7" style="transition-delay: 80ms;">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 gold-border flex items-center justify-center text-gold-300 mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <span class="font-mono text-[11px] text-gold-400 tracking-widest">02 / INTEGRITY</span>
+          <h3 class="font-display font-bold text-xl text-white mt-2">Certified Weight &amp; Gauge</h3>
+          <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+            Strict micrometer SWG checks and verified digital scale weighing ensure you receive exact tonnage every time.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="reveal pillar-card glass-panel rounded-2xl p-7" style="transition-delay: 160ms;">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 gold-border flex items-center justify-center text-gold-300 mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+          </div>
+          <span class="font-mono text-[11px] text-gold-400 tracking-widest">03 / LOGISTICS</span>
+          <h3 class="font-display font-bold text-xl text-white mt-2">Bulk Inventory Readiness</h3>
+          <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+            High-volume stock held near Khiali Chowk for rapid loading and nationwide dispatch without production delays.
+          </p>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="reveal pillar-card glass-panel rounded-2xl p-7" style="transition-delay: 240ms;">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 gold-border flex items-center justify-center text-gold-300 mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+          </div>
+          <span class="font-mono text-[11px] text-gold-400 tracking-widest">04 / LEADERSHIP</span>
+          <h3 class="font-display font-bold text-xl text-white mt-2">Led by Ahmad Khan</h3>
+          <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+            Direct personal accountability from Proprietor Ahmad Khan—honoring every commitment with long-term trust.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 9. INTERACTIVE BULK ORDER & WHOLESALE QUOTE BUILDER ==================== -->
+  <section id="quote-builder" class="py-24 bg-charcoal-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal text-center max-w-3xl mx-auto mb-14">
+        <span class="font-mono text-xs tracking-[0.25em] uppercase text-gold-400">Wholesale Desk</span>
+        <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2 tracking-wide">
+          Bulk Order &amp; Quote Builder
+        </h2>
+        <p class="mt-3 text-slate-400 text-sm sm:text-base">
+          Assemble your multi-item material manifest below and transmit it directly to Proprietor <strong class="text-white">Ahmad Khan</strong> on WhatsApp for today's official wholesale rate.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Add Material Controls -->
+        <div class="reveal lg:col-span-5 glass-panel rounded-2xl p-6 sm:p-8">
+          <div class="flex items-center gap-3 pb-5 mb-6 border-b border-gold-500/20">
+            <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-gold-300 to-gold-600 text-obsidian font-mono font-bold text-sm flex items-center justify-center">01</span>
+            <h3 class="font-display font-bold text-xl text-white">Configure Material</h3>
+          </div>
+
+          <form id="quote-form" class="space-y-4">
+            <div>
+              <label for="qb-product" class="block font-mono text-[11px] uppercase tracking-wider text-gold-300 mb-1.5">Product Line</label>
+              <select id="qb-product" class="w-full rounded-xl bg-obsidian border border-gold-500/25 text-white px-4 py-3 text-sm focus:outline-none focus:border-gold-400">
+                <option value="Iron">Iron (Structural &amp; Industrial Grade)</option>
+                <option value="GI Wire">GI Wire (Galvanized Iron Wire)</option>
+                <option value="Seam Wire">Seam Wire (High-Ductility Seaming)</option>
+                <option value="Nail Wire">Nail Wire (High-Tensile Drawn Wire)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="qb-gauge" class="block font-mono text-[11px] uppercase tracking-wider text-gold-300 mb-1.5">Wire Gauge / Grade</label>
+              <select id="qb-gauge" class="w-full rounded-xl bg-obsidian border border-gold-500/25 text-white px-4 py-3 text-sm font-mono focus:outline-none focus:border-gold-400">
+                <option value="Standard Iron">Standard Iron</option>
+                <option value="8 SWG">8 SWG (4.06 mm)</option>
+                <option value="10 SWG">10 SWG (3.25 mm)</option>
+                <option value="12 SWG">12 SWG (2.64 mm)</option>
+                <option value="14 SWG">14 SWG (2.03 mm)</option>
+                <option value="16 SWG">16 SWG (1.63 mm)</option>
+                <option value="18 SWG">18 SWG (1.22 mm)</option>
+                <option value="20 SWG">20 SWG (0.91 mm)</option>
+                <option value="22 SWG">22 SWG (0.71 mm)</option>
+              </select>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label for="qb-qty" class="block font-mono text-[11px] uppercase tracking-wider text-gold-300 mb-1.5">Quantity</label>
+                <input id="qb-qty" type="number" min="1" step="any" value="1000" required class="w-full rounded-xl bg-obsidian border border-gold-500/25 text-white px-4 py-3 text-sm font-mono focus:outline-none focus:border-gold-400" />
+              </div>
+              <div>
+                <label for="qb-unit" class="block font-mono text-[11px] uppercase tracking-wider text-gold-300 mb-1.5">Unit</label>
+                <select id="qb-unit" class="w-full rounded-xl bg-obsidian border border-gold-500/25 text-white px-4 py-3 text-sm focus:outline-none focus:border-gold-400">
+                  <option value="Kg">Kg</option>
+                  <option value="Tons">Tons</option>
+                  <option value="Coils">Coils</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-shimmer w-full mt-2 py-3.5 px-6 rounded-xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-700 text-obsidian font-bold text-xs uppercase tracking-[0.14em] flex items-center justify-center gap-2 shadow-lg">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+              Add to Quote Manifest
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Live Quote Manifest & Dispatch -->
+        <div class="reveal lg:col-span-7 glass-panel rounded-2xl p-6 sm:p-8" style="transition-delay: 100ms;">
+          <div class="flex items-center justify-between pb-5 mb-6 border-b border-gold-500/20">
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-gold-300 to-gold-600 text-obsidian font-mono font-bold text-sm flex items-center justify-center">02</span>
+              <div>
+                <h3 class="font-display font-bold text-xl text-white">Live Quote Manifest</h3>
+                <p class="font-mono text-[11px] text-slate-400">Total Line Items: <span id="manifest-total-count" class="text-gold-300 font-bold">0</span></p>
+              </div>
+            </div>
+            <button id="clear-manifest-btn" type="button" class="hidden font-mono text-xs text-slate-400 hover:text-red-400 transition-colors">
+              Clear All
+            </button>
+          </div>
+
+          <!-- Manifest Table -->
+          <div class="overflow-x-auto mb-6 rounded-xl border border-gold-500/15 bg-obsidian/70">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-gold-500/15 font-mono text-[10px] uppercase tracking-wider text-gold-400">
+                  <th class="py-3 px-4">Material</th>
+                  <th class="py-3 px-4">Gauge / Grade</th>
+                  <th class="py-3 px-4">Quantity</th>
+                  <th class="py-3 px-4 text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody id="manifest-tbody" class="divide-y divide-slate-800/80 text-sm">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Customer Details -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+            <div>
+              <label for="qb-customer" class="block font-mono text-[11px] uppercase tracking-wider text-slate-400 mb-1.5">Your Name / Company</label>
+              <input id="qb-customer" type="text" placeholder="e.g. Bilal Metal Works" class="w-full rounded-xl bg-obsidian border border-gold-500/25 text-white px-4 py-3 text-sm focus:outline-none focus:border-gold-400" />
+            </div>
+            <div>
+              <label for="qb-city" class="block font-mono text-[11px] uppercase tracking-wider text-slate-400 mb-1.5">Delivery City</label>
+              <input id="qb-city" type="text" placeholder="e.g. Gujranwala / Lahore" class="w-full rounded-xl bg-obsidian border border-gold-500/25 text-white px-4 py-3 text-sm focus:outline-none focus:border-gold-400" />
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-col sm:flex-row gap-3">
+            <button id="send-wa-quote-btn" type="button" class="btn-shimmer flex-1 py-4 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-[0.14em] flex items-center justify-center gap-2.5 shadow-lg transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/></svg>
+              Send Quote via WhatsApp
+            </button>
+            <button id="copy-quote-btn" type="button" class="py-4 px-6 rounded-xl bg-charcoal-800 hover:bg-charcoal-700 gold-border text-gold-300 font-bold text-xs uppercase tracking-[0.14em] flex items-center justify-center gap-2 transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+              Copy Inquiry
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 10. EXECUTIVE CONTACT & LOCATION SECTION ==================== -->
+  <section id="contact" class="py-24 bg-obsidian border-t border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal text-center max-w-3xl mx-auto mb-16">
+        <span class="font-mono text-xs tracking-[0.25em] uppercase text-gold-400">Executive Desk</span>
+        <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2 tracking-wide">
+          Contact &amp; Location
+        </h2>
+        <p class="mt-3 text-slate-400 text-sm sm:text-base">
+          Connect directly with Proprietor <strong class="text-white">Ahmad Khan</strong> for daily wholesale rates, custom wire gauges, and scheduled yard pickups.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Direct Phone Lines Card -->
+        <div class="reveal lg:col-span-6 glass-panel rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-6 mb-6 border-b border-gold-500/20">
+              <div>
+                <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-gold-400">Proprietor</span>
+                <h3 class="font-display font-bold text-2xl text-white mt-1">Ahmad Khan</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-gold-500/10 gold-border font-mono text-[11px] text-gold-300">AK TRADING</span>
+            </div>
+
+            <div class="space-y-4">
+              <!-- Phone 1 -->
+              <div class="flex flex-wrap items-center justify-between gap-3 p-4 rounded-xl bg-obsidian/80 border border-gold-500/20">
+                <div>
+                  <a href="tel:03004698002" class="font-mono text-lg font-bold text-white hover:text-gold-300 transition-colors">0300-4698002</a>
+                  <span class="block text-xs text-emerald-400 font-medium mt-0.5">Primary Line • WhatsApp Direct</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <a href="tel:03004698002" class="px-4 py-2 rounded-lg bg-gradient-to-r from-gold-300 to-gold-500 text-obsidian font-bold text-xs uppercase tracking-wider">Call</a>
+                  <button type="button" onclick="copyText('0300-4698002', '0300-4698002 copied!')" class="px-3.5 py-2 rounded-lg bg-charcoal-800 hover:bg-charcoal-700 gold-border text-gold-300 font-semibold text-xs uppercase tracking-wider">Copy</button>
+                </div>
+              </div>
+
+              <!-- Phone 2 -->
+              <div class="flex flex-wrap items-center justify-between gap-3 p-4 rounded-xl bg-obsidian/80 border border-gold-500/20">
+                <div>
+                  <a href="tel:03214321002" class="font-mono text-lg font-bold text-white hover:text-gold-300 transition-colors">0321-4321002</a>
+                  <span class="block text-xs text-slate-400 mt-0.5">Wholesale Sales &amp; Dispatch</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <a href="tel:03214321002" class="px-4 py-2 rounded-lg bg-gradient-to-r from-gold-300 to-gold-500 text-obsidian font-bold text-xs uppercase tracking-wider">Call</a>
+                  <button type="button" onclick="copyText('0321-4321002', '0321-4321002 copied!')" class="px-3.5 py-2 rounded-lg bg-charcoal-800 hover:bg-charcoal-700 gold-border text-gold-300 font-semibold text-xs uppercase tracking-wider">Copy</button>
+                </div>
+              </div>
+
+              <!-- Phone 3 -->
+              <div class="flex flex-wrap items-center justify-between gap-3 p-4 rounded-xl bg-obsidian/80 border border-gold-500/20">
+                <div>
+                  <a href="tel:03207912691" class="font-mono text-lg font-bold text-white hover:text-gold-300 transition-colors">0320-7912691</a>
+                  <span class="block text-xs text-slate-400 mt-0.5">Office &amp; Trade Inquiries</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <a href="tel:03207912691" class="px-4 py-2 rounded-lg bg-gradient-to-r from-gold-300 to-gold-500 text-obsidian font-bold text-xs uppercase tracking-wider">Call</a>
+                  <button type="button" onclick="copyText('0320-7912691', '0320-7912691 copied!')" class="px-3.5 py-2 rounded-lg bg-charcoal-800 hover:bg-charcoal-700 gold-border text-gold-300 font-semibold text-xs uppercase tracking-wider">Copy</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-gold-500/15 flex items-center justify-between text-xs font-mono text-slate-400">
+            <span>BUSINESS HOURS</span>
+            <span class="text-gold-300 font-semibold">Mon–Sat: 9:00 AM – 8:00 PM</span>
+          </div>
+        </div>
+
+        <!-- Dark-Gold Location Card -->
+        <div class="reveal lg:col-span-6 glass-panel rounded-2xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden" style="transition-delay: 100ms;">
+          <!-- Subtle Architectural Grid -->
+          <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#D4AF37 1px, transparent 1px); background-size: 22px 22px;"></div>
+
+          <div class="relative z-10">
+            <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-gold-400">Headquarters &amp; Supply Yard</span>
+            <h3 class="font-display font-bold text-2xl sm:text-3xl text-white mt-2">Gujranwala Industrial Hub</h3>
+
+            <div class="mt-6 p-5 rounded-xl bg-obsidian/85 gold-border space-y-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-lg bg-gold-500/15 gold-border flex items-center justify-center text-gold-300 shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <div>
+                  <p class="font-mono text-[11px] uppercase tracking-wider text-gold-400">Official Street Address</p>
+                  <p class="text-base text-white font-medium mt-1 leading-relaxed">
+                    Raza Estate, Sultan Estate, Near Khiali Chowk,<br />
+                    Gujranwala, 52250, Pakistan
+                  </p>
+                </div>
+              </div>
+
+              <div class="pt-3 border-t border-gold-500/15 flex flex-wrap gap-3">
+                <button type="button" onclick="copyText('Raza Estate, Sultan Estate, Near Khiali Chowk, Gujranwala, 52250, Pakistan', 'Full address copied!')" class="px-4 py-2 rounded-lg bg-charcoal-800 hover:bg-charcoal-700 gold-border text-gold-300 text-xs font-semibold uppercase tracking-wider">
+                  Copy Address
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative z-10 mt-8">
+            <a href="https://www.google.com/maps/search/?api=1&query=Raza+Estate,+Sultan+Estate,+Near+Khiali+Chowk,+Gujranwala,+52250,+Pakistan" target="_blank" rel="noopener noreferrer" class="btn-shimmer w-full py-4 px-6 rounded-xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-700 text-obsidian font-bold text-xs uppercase tracking-[0.15em] flex items-center justify-center gap-2.5 shadow-lg">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              Get Google Maps Directions
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-charcoal-900 border-t border-gold-500/20 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-400">
+      <div class="text-center md:text-left">
+        <span class="font-display font-bold text-sm tracking-[0.16em] text-white">AK TRADING</span>
+        <span class="mx-2 text-gold-500">|</span>
+        <span>Ahmad Khan Trading • Gujranwala, Pakistan</span>
+      </div>
+      <div>
+        &copy; <span id="year-now"></span> AK Trading. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 11. FLOATING ANIMATED WHATSAPP BUTTON ==================== -->
+  <a href="https://wa.me/923004698002?text=Assalam-o-Alaikum%20Ahmad%20Khan%20Sahib%20(AK%20Trading)%2C%20I%20would%20like%20to%20inquire%20about%20today%27s%20wholesale%20rates." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="wa-pulse fixed bottom-6 right-6 z-50 w-14 h-14 sm:w-auto sm:h-auto sm:px-5 sm:py-3.5 rounded-full bg-gradient-to-r from-emerald-600 to-emerald-500 text-white font-bold text-xs uppercase tracking-wider shadow-[0_0_25px_rgba(16,185,129,0.45)] flex items-center justify-center gap-2.5 transition-transform hover:scale-105">
+    <svg class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/></svg>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- ==================== GLASSMORPHIC SPECIFICATIONS MODAL ==================== -->
+  <div id="specs-modal" class="hidden fixed inset-0 z-[90] bg-obsidian/85 backdrop-blur-md flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="glass-panel rounded-2xl max-w-lg w-full overflow-hidden shadow-[0_25px_70px_rgba(0,0,0,0.85)]">
+      <div class="px-6 py-5 border-b border-gold-500/20 flex items-center justify-between bg-charcoal-900/90">
+        <div>
+          <span id="modal-sub" class="font-mono text-[10px] uppercase tracking-[0.22em] text-gold-400"></span>
+          <h3 id="modal-title" class="font-display font-bold text-2xl text-white mt-0.5"></h3>
+        </div>
+        <button id="modal-close-x" type="button" class="p-2 rounded-lg text-slate-400 hover:text-gold-300 hover:bg-charcoal-800" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-6 space-y-5">
+        <p id="modal-desc" class="text-sm text-slate-300 leading-relaxed"></p>
+        <div id="modal-specs" class="rounded-xl bg-obsidian/80 border border-gold-500/20 divide-y divide-gold-500/10 text-sm"></div>
+        <div class="flex gap-3 pt-1">
+          <button id="modal-add-btn" type="button" class="btn-shimmer flex-1 py-3.5 rounded-xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-700 text-obsidian font-bold text-xs uppercase tracking-[0.14em]">
+            Add to Quote Builder
+          </button>
+          <button id="modal-close-btn" type="button" class="px-5 py-3.5 rounded-xl bg-charcoal-800 hover:bg-charcoal-700 text-slate-300 font-semibold text-xs uppercase tracking-wider">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== GOLD TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-[100] px-5 py-3 rounded-xl bg-charcoal-900 border border-gold-400/60 text-white text-xs sm:text-sm font-medium shadow-[0_10px_35px_rgba(212,175,55,0.25)] flex items-center gap-2.5">
+    <span class="w-2 h-2 rounded-full bg-gold-400 shadow-[0_0_8px_#F3D578]"></span>
+    <span id="toast-msg">Notification</span>
+  </div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    document.getElementById('year-now').textContent = new Date().getFullYear();
+
+    /* ==================== 1. SCROLL PROGRESS BAR ==================== */
+    const progressBar = document.getElementById('scroll-progress');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      progressBar.style.width = pct + '%';
+    }, { passive: true });
+
+    /* ==================== 2. HERO CANVAS WIRE-MESH ANIMATION ==================== */
+    (function initHeroCanvas() {
+      const canvas = document.getElementById('hero-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let width, height, particles = [];
+      const mouse = { x: -9999, y: -9999 };
+
+      function resize() {
+        width = canvas.width = canvas.offsetWidth;
+        height = canvas.height = canvas.offsetHeight;
+        const count = Math.min(Math.floor((width * height) / 18000), 65);
+        particles = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.45,
+          vy: (Math.random() - 0.5) * 0.45,
+          r: Math.random() * 1.8 + 0.8,
+          gold: Math.random() > 0.35
+        }));
+      }
+
+      window.addEventListener('resize', resize);
+      window.addEventListener('mousemove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+      });
+      window.addEventListener('mouseleave', () => {
+        mouse.x = -9999;
+        mouse.y = -9999;
+      });
+
+      function animate() {
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+
+          if (p.x < 0 || p.x > width) p.vx *= -1;
+          if (p.y < 0 || p.y > height) p.vy *= -1;
+
+          // Subtle mouse repulsion/interaction
+          const dxm = p.x - mouse.x;
+          const dym = p.y - mouse.y;
+          const distM = Math.hypot(dxm, dym);
+          if (distM < 130 && distM > 0) {
+            p.x += (dxm / distM) * 0.6;
+            p.y += (dym / distM) * 0.6;
+          }
+
+          // Draw node
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = p.gold ? 'rgba(212, 175, 55, 0.7)' : 'rgba(203, 213, 225, 0.45)';
+          ctx.fill();
+
+          // Connect tensile strands
+          for (let j = i + 1; j < particles.length; j++) {
+            const p2 = particles[j];
+            const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+            if (dist < 145) {
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(p2.x, p2.y);
+              const alpha = (1 - dist / 145) * 0.22;
+              ctx.strokeStyle = p.gold ? `rgba(212, 175, 55, ${alpha})` : `rgba(203, 213, 225, ${alpha * 0.8})`;
+              ctx.lineWidth = 0.8;
+              ctx.stroke();
+            }
+          }
+        }
+        requestAnimationFrame(animate);
+      }
+
+      window.addEventListener('load', () => {
+        resize();
+        animate();
+      });
+    })();
+
+    /* ==================== 5 & 6. SCROLL REVEAL & NUMBER COUNTERS ==================== */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          // Trigger any counters inside
+          entry.target.querySelectorAll('.counter').forEach(runCounter);
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+    function runCounter(el) {
+      if (el.dataset.counted) return;
+      el.dataset.counted = 'true';
+      const target = parseInt(el.dataset.target, 10);
+      const duration = 1200;
+      const start = performance.now();
+      function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.floor(eased * target);
+        if (progress < 1) requestAnimationFrame(step);
+        else el.textContent = target;
+      }
+      requestAnimationFrame(step);
+    }
+
+    /* ==================== MOBILE DRAWER ==================== */
+    const drawer = document.getElementById('mobile-drawer');
+    const drawerOverlay = document.getElementById('mobile-drawer-overlay');
+    function openDrawer() {
+      drawerOverlay.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        drawerOverlay.classList.remove('opacity-0');
+        drawer.classList.remove('translate-x-full');
+      });
+    }
+    function closeDrawer() {
+      drawerOverlay.classList.add('opacity-0');
+      drawer.classList.add('translate-x-full');
+      setTimeout(() => drawerOverlay.classList.add('hidden'), 300);
+    }
+    document.getElementById('mobile-open-btn').addEventListener('click', openDrawer);
+    document.getElementById('mobile-close-btn').addEventListener('click', closeDrawer);
+    drawerOverlay.addEventListener('click', closeDrawer);
+    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', closeDrawer));
+
+    /* ==================== TOAST & CLIPBOARD ==================== */
+    let toastTimer;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      document.getElementById('toast-msg').textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('hidden'), 3000);
+    }
+
+    function copyText(text, successMsg = 'Copied!') {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(successMsg);
+      } catch (e) {
+        showToast('Unable to copy automatically.');
+      }
+    }
+
+    /* ==================== 7. PRODUCT CATALOG & 3D SPOTLIGHT CARDS ==================== */
+    const PRODUCTS = [
+      {
+        id: 'iron',
+        name: 'Iron',
+        category: 'Iron',
+        subtitle: 'Structural & Industrial Grade',
+        defaultGauge: 'Standard Iron',
+        desc: 'Heavy-duty structural and industrial-grade iron stock supplied in bulk for fabrication, workshops, and infrastructure.',
+        specs: [
+          { k: 'Grade', v: 'Structural & Industrial Iron' },
+          { k: 'Supply Form', v: 'Bars, Billets & Bulk Lots' },
+          { k: 'Dispatch Units', v: 'Kg / Metric Tons' },
+          { k: 'Applications', v: 'Fabrication, Workshops & Construction' }
+        ],
+        svg: `
+          <svg class="w-full h-40" viewBox="0 0 320 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="gIron" x1="0" y1="0" x2="320" y2="150" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F3D578"/><stop offset="1" stop-color="#9A7B2C"/>
+              </linearGradient>
+            </defs>
+            <rect width="320" height="150" fill="#06080C"/>
+            <path d="M50 96L105 52H265L210 96H50Z" fill="#1C2431" stroke="#CBD5E1" stroke-width="1.4"/>
+            <path d="M50 96V112H210V96H50Z" fill="#0D1117" stroke="url(#gIron)" stroke-width="1.4"/>
+            <path d="M210 96L265 52V68L210 112V96Z" fill="#2A3444" stroke="#CBD5E1" stroke-width="1.2"/>
+            <path d="M80 72L135 28H255L200 72H80Z" fill="#131922" stroke="url(#gIron)" stroke-width="1.5"/>
+          </svg>`
+      },
+      {
+        id: 'gi-wire',
+        name: 'GI Wire',
+        category: 'GI Wire',
+        subtitle: 'Galvanized Iron Wire (8–22 SWG)',
+        defaultGauge: '14 SWG',
+        desc: 'Zinc-coated, corrosion-resistant galvanized iron wire engineered for binding, fencing, wire mesh, and hardware.',
+        specs: [
+          { k: 'Finish', v: 'Hot-Dip / Electro Zinc Galvanized' },
+          { k: 'SWG Range', v: '8 SWG to 22 SWG' },
+          { k: 'Packaging', v: 'Tightly Wound Industrial Coils' },
+          { k: 'Applications', v: 'Binding, Fencing, Mesh & Hardware' }
+        ],
+        svg: `
+          <svg class="w-full h-40" viewBox="0 0 320 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="150" fill="#06080C"/>
+            <circle cx="160" cy="75" r="50" stroke="#CBD5E1" stroke-width="8"/>
+            <circle cx="160" cy="75" r="38" stroke="#64748B" stroke-width="6"/>
+            <circle cx="160" cy="75" r="26" stroke="#D4AF37" stroke-width="4"/>
+            <circle cx="160" cy="75" r="15" fill="#0D1117" stroke="#F3D578" stroke-width="1.5"/>
+            <path d="M210 75H280" stroke="#CBD5E1" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>`
+      },
+      {
+        id: 'seam-wire',
+        name: 'Seam Wire',
+        category: 'Seam Wire',
+        subtitle: 'High-Ductility Seaming Wire',
+        defaultGauge: '16 SWG',
+        desc: 'High-ductility, uniform-diameter wire designed for sheet metal seaming, drums, HVAC ducts, and precision fabrication.',
+        specs: [
+          { k: 'Property', v: 'High Ductility & Smooth Bend' },
+          { k: 'SWG Range', v: '10 SWG to 22 SWG' },
+          { k: 'Supply Form', v: 'Precision Spools & Coils' },
+          { k: 'Applications', v: 'Sheet Metal, Drums, Ducts & Fabrication' }
+        ],
+        svg: `
+          <svg class="w-full h-40" viewBox="0 0 320 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="150" fill="#06080C"/>
+            <rect x="92" y="28" width="16" height="94" rx="3" fill="#334155" stroke="#CBD5E1" stroke-width="1.2"/>
+            <rect x="212" y="28" width="16" height="94" rx="3" fill="#334155" stroke="#CBD5E1" stroke-width="1.2"/>
+            <rect x="108" y="38" width="104" height="74" fill="#131922"/>
+            <path d="M108 48H212M108 58H212M108 68H212M108 78H212M108 88H212M108 98H212" stroke="#D4AF37" stroke-width="2.5"/>
+          </svg>`
+      },
+      {
+        id: 'nail-wire',
+        name: 'Nail Wire',
+        category: 'Nail Wire',
+        subtitle: 'High-Tensile Drawn Wire',
+        defaultGauge: '10 SWG',
+        desc: 'High-tensile low-carbon steel wire rod and drawn wire offering consistent diameter and strength for nail manufacturing.',
+        specs: [
+          { k: 'Material', v: 'Low-Carbon High-Tensile Steel' },
+          { k: 'SWG Range', v: '8 SWG to 18 SWG' },
+          { k: 'Supply Form', v: 'Heavy Production Coils' },
+          { k: 'Applications', v: 'Wire Nail Machines & Fastener Plants' }
+        ],
+        svg: `
+          <svg class="w-full h-40" viewBox="0 0 320 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="150" fill="#06080C"/>
+            <circle cx="118" cy="75" r="42" stroke="#94A3B8" stroke-width="8"/>
+            <circle cx="118" cy="75" r="28" stroke="#D4AF37" stroke-width="4.5"/>
+            <path d="M196 46H268M196 65H268M196 84H268M196 103H268" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+            <rect x="190" y="40" width="7" height="69" rx="2" fill="#F3D578"/>
+          </svg>`
+      }
+    ];
+
+    const productsGrid = document.getElementById('products-grid');
+    let activeModalProduct = null;
+
+    function renderProducts(filter = 'all') {
+      const list = filter === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.category === filter);
+      productsGrid.innerHTML = list.map((p) => `
+        <article class="spotlight-card glass-panel rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative border-b border-gold-500/20">
+            ${p.svg}
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-obsidian/90 gold-border font-mono text-[10px] uppercase tracking-widest text-gold-300">
+              ${p.category}
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-display font-bold text-2xl text-white">${p.name}</h3>
+            <p class="font-mono text-[11px] text-gold-400 mt-1">${p.subtitle}</p>
+            <p class="mt-3 text-sm text-slate-400 leading-relaxed flex-1">${p.desc}</p>
+            <div class="mt-6 pt-4 border-t border-gold-500/15 flex gap-2.5">
+              <button type="button" onclick="openSpecs('${p.id}')" class="flex-1 py-2.5 px-3 rounded-lg bg-charcoal-800 hover:bg-charcoal-700 gold-border text-gold-300 font-semibold text-xs uppercase tracking-wider transition-colors">
+                View Specs
+              </button>
+              <button type="button" onclick="quickAdd('${p.id}')" class="flex-1 py-2.5 px-3 rounded-lg bg-gradient-to-r from-gold-300 to-gold-500 text-obsidian font-bold text-xs uppercase tracking-wider transition-opacity hover:opacity-90">
+                + Add Quote
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      // Attach 3D tilt & spotlight pointer tracking
+      document.querySelectorAll('.spotlight-card').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          card.style.setProperty('--mouse-x', `${x}px`);
+          card.style.setProperty('--mouse-y', `${y}px`);
+          const rotX = ((y / rect.height) - 0.5) * -7;
+          const rotY = ((x / rect.width) - 0.5) * 7;
+          card.style.transform = `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+        });
+      });
+    }
+
+    // Filter Pills
+    document.querySelectorAll('.filter-pill').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-pill').forEach((b) => {
+          b.className = 'filter-pill px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider transition-all text-slate-300 hover:text-gold-300';
+        });
+        btn.className = 'filter-pill px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider transition-all bg-gradient-to-r from-gold-300 to-gold-500 text-obsidian';
+        renderProducts(btn.dataset.filter);
+      });
+    });
+
+    /* ==================== SPECS MODAL ==================== */
+    const specsModal = document.getElementById('specs-modal');
+    function openSpecs(id) {
+      const p = PRODUCTS.find(item => item.id === id);
+      if (!p) return;
+      activeModalProduct = p;
+      document.getElementById('modal-sub').textContent = p.subtitle;
+      document.getElementById('modal-title').textContent = p.name;
+      document.getElementById('modal-desc').textContent = p.desc;
+      document.getElementById('modal-specs').innerHTML = p.specs.map(s => `
+        <div class="px-4 py-3 flex justify-between gap-4">
+          <span class="font-mono text-xs uppercase text-gold-400">${s.k}</span>
+          <span class="text-white font-medium text-right">${s.v}</span>
+        </div>
+      `).join('');
+      specsModal.classList.remove('hidden');
+    }
+    function closeSpecs() {
+      specsModal.classList.add('hidden');
+      activeModalProduct = null;
+    }
+    document.getElementById('modal-close-x').addEventListener('click', closeSpecs);
+    document.getElementById('modal-close-btn').addEventListener('click', closeSpecs);
+    specsModal.addEventListener('click', (e) => { if (e.target === specsModal) closeSpecs(); });
+    document.getElementById('modal-add-btn').addEventListener('click', () => {
+      if (activeModalProduct) {
+        quickAdd(activeModalProduct.id);
+        closeSpecs();
+        document.getElementById('quote-builder').scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+
+    /* ==================== 9. QUOTE BUILDER LOGIC ==================== */
+    let manifest = [
+      { id: Date.now(), product: 'GI Wire', gauge: '14 SWG', qty: 1000, unit: 'Kg' }
+    ];
+
+    function quickAdd(id) {
+      const p = PRODUCTS.find(item => item.id === id);
+      if (!p) return;
+      manifest.push({ id: Date.now() + Math.random(), product: p.name, gauge: p.defaultGauge, qty: 1000, unit: 'Kg' });
+      renderManifest();
+      showToast(`${p.name} added to Quote Manifest!`);
+    }
+
+    function removeManifestItem(id) {
+      manifest = manifest.filter(i => i.id !== id);
+      renderManifest();
+    }
+
+    function renderManifest() {
+      const tbody = document.getElementById('manifest-tbody');
+      const count = manifest.length;
+      document.getElementById('manifest-total-count').textContent = count;
+      document.getElementById('clear-manifest-btn').classList.toggle('hidden', count === 0);
+
+      ['nav-quote-count', 'mobile-quote-count'].forEach(id => {
+        const el = document.getElementById(id);
+        el.textContent = count;
+        el.classList.toggle('hidden', count === 0);
+      });
+
+      if (count === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="4" class="py-8 px-4 text-center text-slate-400 text-xs font-mono">
+              Your manifest is empty. Add materials from the left panel or product cards.
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      tbody.innerHTML = manifest.map(item => `
+        <tr class="hover:bg-charcoal-800/50 transition-colors">
+          <td class="py-3.5 px-4 font-semibold text-white">${item.product}</td>
+          <td class="py-3.5 px-4 font-mono text-xs text-gold-300">${item.gauge}</td>
+          <td class="py-3.5 px-4 font-mono text-xs text-slate-200">${item.qty} ${item.unit}</td>
+          <td class="py-3.5 px-4 text-right">
+            <button type="button" onclick="removeManifestItem(${item.id})" class="text-slate-400 hover:text-red-400 p-1" aria-label="Remove item">
+              <svg class="w-4 h-4 inline" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function buildWhatsAppMessage() {
+      const customer = document.getElementById('qb-customer').value.trim();
+      const city = document.getElementById('qb-city').value.trim();
+      let msg = `Assalam-o-Alaikum Ahmad Khan Sahib (AK Trading),\n\nI would like to request today's wholesale rate for the following order:\n`;
+      if (manifest.length === 0) {
+        msg += `\n• General Wholesale Rate Inquiry (Iron / Industrial Wire)\n`;
+      } else {
+        msg += `\n` + manifest.map((item, idx) => `${idx + 1}. ${item.product} (${item.gauge}) — ${item.qty} ${item.unit}`).join('\n') + `\n`;
+      }
+      if (customer) msg += `\nName / Company: ${customer}`;
+      if (city) msg += `\nDelivery City: ${city}`;
+      msg += `\n\nPlease share today's best rate. Thank you!`;
+      return msg;
+    }
+
+    document.getElementById('quote-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const product = document.getElementById('qb-product').value;
+      const gauge = document.getElementById('qb-gauge').value;
+      const qty = parseFloat(document.getElementById('qb-qty').value);
+      const unit = document.getElementById('qb-unit').value;
+      if (!qty || qty <= 0) {
+        showToast('Please enter a valid quantity.');
+        return;
+      }
+      manifest.push({ id: Date.now() + Math.random(), product, gauge, qty, unit });
+      renderManifest();
+      showToast(`Added ${qty} ${unit} of ${product} to manifest.`);
+    });
+
+    document.getElementById('clear-manifest-btn').addEventListener('click', () => {
+      manifest = [];
+      renderManifest();
+      showToast('Quote manifest cleared.');
+    });
+
+    document.getElementById('send-wa-quote-btn').addEventListener('click', () => {
+      const encoded = encodeURIComponent(buildWhatsAppMessage());
+      window.open(`https://wa.me/923004698002?text=${encoded}`, '_blank', 'noopener,noreferrer');
+    });
+
+    document.getElementById('copy-quote-btn').addEventListener('click', () => {
+      copyText(buildWhatsAppMessage(), 'Wholesale inquiry copied to clipboard!');
+    });
+
+    // Initial Render
+    renderProducts('all');
+    renderManifest();
+  </script>
+</body>
+</html>
